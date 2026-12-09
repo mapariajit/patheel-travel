@@ -1,7 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">\n<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-src 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#10251f"><meta name="description" content="Discover meaningful journeys with PATHEEL. Share your travel plan and receive a personalised itinerary and quote.">
 <title>PATHEEL — Travel with purpose</title>
 <style>
@@ -25,7 +27,5 @@
 </form></div></section>
 </main>
 <footer class="footer"><strong>PATHEEL</strong><span>Travel with purpose.</span><span><a href="partners.html">Partner with PATHEEL</a> · <a href="b2b.html">B2B travel trade</a> · WhatsApp: <a href="https://wa.me/918623893909">+91 86238 93909</a></span></footer>
-<script>
-document.getElementById('leadForm').addEventListener('submit',function(e){e.preventDefault();const d=Object.fromEntries(new FormData(this).entries());const msg='PATHEEL Travel Enquiry%0A'+Object.entries(d).map(([k,v])=>encodeURIComponent(k+': '+v)).join('%0A');window.open('https://wa.me/918623893909?text='+msg,'_blank','noopener');});
-</script>
+<script src="patheel.js" defer></script>
 </body></html>
