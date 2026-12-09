@@ -7,6 +7,12 @@
   }
   const leadForm = document.getElementById("leadForm");
   if (leadForm) {
+    const requestedItinerary = new URLSearchParams(window.location.search).get("itinerary");
+    const notesField = leadForm.elements.namedItem("notes");
+    if (requestedItinerary && notesField) {
+      const safeItinerary = requestedItinerary.replace(/[<>\r\n]/g, "").slice(0, 120);
+      notesField.value = "Requested sample itinerary: " + safeItinerary + (notesField.value ? "\n" + notesField.value : "");
+    }
     leadForm.addEventListener("submit", function (event) {
       event.preventDefault();
       if (!leadForm.reportValidity()) return;
