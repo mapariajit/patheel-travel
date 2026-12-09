@@ -12,6 +12,9 @@ class AuditParser(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == "script":
+            # JSON-LD is inert structured data, not executable inline JavaScript.
+            if attrs.get("type", "").lower() == "application/ld+json":
+                return
             src = attrs.get("src", "")
             if not src:
                 errors.append(f"{self.file}: inline script is not allowed")
@@ -37,4 +40,4 @@ for html in sorted(ROOT.glob("*.html")):
 if errors:
     print("\n".join(errors))
     sys.exit(1)
-print("PATHEEL static security checks passed: local references resolve; no inline scripts or javascript: URLs.")
+print("PATHEEL static security checks passed: local references resolve; no executable inline scripts or javascript: URLs.")
