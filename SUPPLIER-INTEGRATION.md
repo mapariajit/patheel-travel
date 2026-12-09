@@ -5,9 +5,19 @@ Last updated: 2026-12-09
 ## Integration decision
 
 ### Viator — first priority (tours and activities)
+
+#### Registered-account next steps
+1. Sign in to the Viator partner dashboard.
+2. Open Tools → Affiliate API → Start your development.
+3. Verify the account email and generate the API key.
+4. Keep the key private. Do not paste it into chat, WhatsApp, HTML, JavaScript, or a public GitHub issue.
+5. Basic Access is the default affiliate tier. It supports product search/content and referral checkout on Viator. Full Access is separately requested and approved; it adds broader real-time availability/pricing features.
+6. If the dashboard does not show the API key or development tool, contact affiliateapi@tripadvisor.com from the registered account email.
+
 - Start with Viator's Affiliate API Basic Access.
 - Affiliate customers complete the transaction on Viator; PATHEEL can earn commission on qualifying referred bookings.
 - Basic access is self-service after affiliate registration, subject to Viator's current partner qualification and terms.
+- Viator's documented setup path is Partner Dashboard → Tools → Affiliate API → Start your development; verify the email and generate the key.
 - Full access / Full + Booking require approval and certification. Do not advertise real-time pricing as live until the approved API tier supports it and the integration has passed required checks.
 - Official resources:
   - Affiliate API: https://partnerresources.viator.com/travel-commerce/affiliate/
