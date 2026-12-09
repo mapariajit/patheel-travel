@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mapariajit.github.io/patheel-travel/sitemap.xml
