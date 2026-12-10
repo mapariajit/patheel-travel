@@ -1,25 +1,25 @@
-# PATHEEL — Travel enquiry website
+# PATHEEL Travel & Tourism
 
-A responsive, static travel enquiry website for PATHEEL.
+A free-to-host, PATHEEL-branded travel and tourism website designed for GitHub Pages.
 
-## Current enquiry flow
-- Visitors submit trip details on the website.
-- The form opens WhatsApp to **+91 86238 93909** with the enquiry pre-filled.
-- The customer must tap Send in WhatsApp.
-- PATHEEL reviews the enquiry, proposes an itinerary and price, and confirms only after customer approval.
-- No payment is collected by this website.
+## Website
+https://mapariajit.github.io/patheel-travel/
 
-## Publish free with GitHub Pages
-1. Open **Settings** in this repository.
-2. Open **Pages** under the Code and automation section.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch **main** and folder **/(root)**, then Save.
-5. Wait for GitHub Pages to finish publishing. The URL will be:
-   https://mapariajit.github.io/patheel-travel/
+## Features
+- Responsive PATHEEL Travel & Tourism homepage
+- Sample domestic and international tour collections
+- Destination, trip-style and region filtering
+- Custom trip enquiry form that opens WhatsApp to +91 86238 93909
+- Enquiry-first booking: itinerary, availability and final price are confirmed with the customer before booking
+- Search-engine metadata and sitemap
 
-## Important integrations not yet connected
-- Google Sheets: this version does not write leads to your spreadsheet. Enquiries arrive through WhatsApp.
-- Cashfree: not connected. Add payment only after itinerary and price approval, using Cashfree's hosted checkout and secure server-side verification. Never put Cashfree secret keys in browser code or this repository.
+## Free hosting
+This site is a static website and can be hosted on GitHub Pages at no hosting charge within GitHub's applicable limits.
 
-## Files
-- `index.html`: complete static website.
+Repository Settings → Pages → Deploy from a branch → main → /(root).
+
+## Important booking disclosures
+Tour cards are sample package ideas. They do not show live supplier inventory, guaranteed availability or real-time prices. PATHEEL must confirm the final itinerary, supplier, availability, inclusions and price before accepting a booking. The enquiry form sends a prepared WhatsApp message; it does not store leads in Google Sheets or collect payment.
+
+## Contact
+WhatsApp: +91 86238 93909
